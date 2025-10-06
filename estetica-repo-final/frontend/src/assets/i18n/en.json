@@ -1,0 +1,42 @@
+{
+  "NAV": {
+    "HOME": "Home",
+    "SERVICIOS": "Services",
+    "GALERIA": "Gallery",
+    "RESERVAR": "Book",
+    "BLOG": "Blog"
+  },
+  "HOME": {
+    "TITLE": "Luxury beauty treatments in Oviedo",
+    "SUBTITLE": "Care for your skin with our premium products and exclusive service.",
+    "CTA": "Book now",
+    "SERVICES_TITLE": "Featured services"
+  },
+  "SERVICIOS": {
+    "TITLE": "Services"
+  },
+  "SERV1": {
+    "TITLE": "Premium Facial Treatment",
+    "DESCRIPTION": "Renew and revitalize your skin with advanced techniques."
+  },
+  "SERV2": {
+    "TITLE": "Advanced Laser Hair Removal",
+    "DESCRIPTION": "Long-lasting results with maximum safety."
+  },
+  "GALERIA": {
+    "TITLE": "Gallery"
+  },
+  "BLOG": {
+    "TITLE": "Blog"
+  },
+  "RESERVAR": {
+    "TITLE": "Book your appointment"
+  },
+  "FORM": {
+    "NAME": "Name",
+    "EMAIL": "Email",
+    "SERVICE": "Service",
+    "DATE": "Date & time",
+    "SUBMIT": "Request appointment"
+  }
+}

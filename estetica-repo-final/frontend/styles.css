@@ -1,0 +1,7 @@
+body{font-family: Arial, Helvetica, sans-serif; margin:0; padding:0; color:#222}
+header{background:#f8f3ef;padding:16px 24px;display:flex;align-items:center;justify-content:space-between}
+h1{margin:0;font-size:20px;color:#333}
+nav a{color:#666;text-decoration:none;margin-left:12px}
+#hero{padding:48px 24px;text-align:center;background:linear-gradient(180deg,#fff,#f6f0ee)}
+.cta{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:8px;background:#d67; color:white;text-decoration:none}
+footer{padding:16px 24px;text-align:center;background:#faf7f6;margin-top:24px}

@@ -1,0 +1,42 @@
+{
+  "NAV": {
+    "HOME": "Inicio",
+    "SERVICIOS": "Servicios",
+    "GALERIA": "Galería",
+    "RESERVAR": "Reservar",
+    "BLOG": "Blog"
+  },
+  "HOME": {
+    "TITLE": "Tratamientos de belleza de lujo en Oviedo",
+    "SUBTITLE": "Cuida tu piel con los mejores productos y el trato más exclusivo.",
+    "CTA": "Reserva ahora",
+    "SERVICES_TITLE": "Nuestros servicios destacados"
+  },
+  "SERVICIOS": {
+    "TITLE": "Servicios"
+  },
+  "SERV1": {
+    "TITLE": "Tratamiento Facial Premium",
+    "DESCRIPTION": "Renueva y revitaliza la piel con técnicas avanzadas."
+  },
+  "SERV2": {
+    "TITLE": "Depilación Láser Avanzada",
+    "DESCRIPTION": "Resultados duraderos con máxima seguridad."
+  },
+  "GALERIA": {
+    "TITLE": "Galería"
+  },
+  "BLOG": {
+    "TITLE": "Blog"
+  },
+  "RESERVAR": {
+    "TITLE": "Reserva tu cita"
+  },
+  "FORM": {
+    "NAME": "Nombre",
+    "EMAIL": "Email",
+    "SERVICE": "Servicio",
+    "DATE": "Fecha y hora",
+    "SUBMIT": "Solicitar cita"
+  }
+}

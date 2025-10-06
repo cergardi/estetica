@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Estética - Reserva Online</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Estética — Reserva tus tratamientos online.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Estética Bonita</h1>
+    <nav><a href="/servicios.html">Servicios</a> · <a href="/galeria.html">Galería</a> · <a href="/reservar.html">Reservar</a></nav>
+  </header>
+  <main>
+    <section id="hero">
+      <h2>Cuida tu piel. Reserva en 1 click.</h2>
+      <p>Especialistas en tratamientos faciales y corporales.</p>
+      <a class="cta" href="/reservar.html">Reserva ahora</a>
+    </section>
+    <section id="blog-preview">
+      <h3>Últimos artículos</h3>
+      <ul id="posts"></ul>
+    </section>
+  </main>
+  <footer>
+    <p>Estética Bonita — Madrid · Tel: 600 000 000</p>
+  </footer>
+
+  <script>
+  async function loadPosts(){
+    try{
+      const res = await fetch('/api/cms/posts');
+      const posts = await res.json();
+      const ul = document.getElementById('posts');
+      posts.slice(0,3).forEach(p=>{
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = '/blog/' + p.id + '.html';
+        a.textContent = p.title;
+        li.appendChild(a);
+        ul.appendChild(li);
+      });
+    }catch(e){
+      console.warn('No se pudieron cargar posts', e);
+    }
+  }
+  loadPosts();
+  </script>
+</body>
+</html>

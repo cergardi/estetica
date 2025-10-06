@@ -1,0 +1,28 @@
+# render.yaml - Render services configuration (template)
+# Usage: Upload this to Render when creating services or use Render CLI.
+services:
+  - type: web_service
+    name: estetica-api-gateway
+    env: docker
+    plan: free
+    repo: https://github.com/<YOUR-USER>/estetica
+    branch: main
+    path: api-gateway
+    buildCommand: ""
+    startCommand: "node index.js"
+  - type: web_service
+    name: estetica-booking-service
+    env: docker
+    plan: free
+    repo: https://github.com/<YOUR-USER>/estetica
+    branch: main
+    path: booking-service
+    startCommand: "node index.js"
+  - type: web_service
+    name: estetica-cms-service
+    env: docker
+    plan: free
+    repo: https://github.com/<YOUR-USER>/estetica
+    branch: main
+    path: cms-service
+    startCommand: "node index.js"

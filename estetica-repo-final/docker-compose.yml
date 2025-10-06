@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  api-gateway:
+    build: ./api-gateway
+    ports:
+      - '3000:3000'
+    depends_on:
+      - booking-service
+      - cms-service
+
+  booking-service:
+    build: ./booking-service
+    ports:
+      - '4001:4001'
+
+  cms-service:
+    build: ./cms-service
+    ports:
+      - '5001:5001'
